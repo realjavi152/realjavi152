@@ -1,8 +1,8 @@
-![Motion Control · 电机调试与 PROFINET 总线运动控制](https://raw.githubusercontent.com/realjavi152-jpg/realjavi152-jpg/main/motion.svg)
+![Motion Control · 电机调试与 PROFINET 总线运动控制解决方案](https://raw.githubusercontent.com/realjavi152-jpg/realjavi152-jpg/main/motion.svg)
 
-## 电机调试与 PROFINET 总线运动控制
+## 电机调试与 PROFINET 总线运动控制解决方案
 
-我专注于直线电机、DD 直驱电机、音圈电机、防爆电机、直流电机等各类电机的调试，以及基于 PROFINET 总线的运动控制。
+我专注于直线电机、DD 直驱电机、音圈电机、防爆电机、直流电机等各类电机的调试，以及基于 PROFINET 总线的运动控制解决方案。
 
 ### 直线电机调试工具
 
