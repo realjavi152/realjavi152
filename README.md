@@ -1,4 +1,4 @@
-![Motion Control · 电机调试与 PROFINET 总线运动控制解决方案](https://raw.githubusercontent.com/realjavi152/realjavi152/main/motion.svg)
+![Motion Control · 电机调试与 PROFINET 总线运动控制解决方案](https://raw.githubusercontent.com/realjavi152/realjavi152/e69279f6379508c714053e6c6bb35e4a4900ccfa/motion.svg)
 
 ## 电机调试与 PROFINET 总线运动控制解决方案
 
