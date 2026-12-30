@@ -1,8 +1,12 @@
-![Motion Control · 直线电机与运动控制](https://raw.githubusercontent.com/realjavi152-jpg/realjavi152-jpg/main/motion.svg)
+![Motion Control · 电机调试与 PROFINET 总线运动控制](https://raw.githubusercontent.com/realjavi152-jpg/realjavi152-jpg/main/motion.svg)
 
-## 直线电机调试与运动控制
+## 电机调试与 PROFINET 总线运动控制
 
-这里收录了我用 Python 和 PowerShell 整理的直线电机调试工具。按驱动器型号选择对应的项目，就能查看使用说明和脚本。
+我专注于直线电机、DD 直驱电机、音圈电机、防爆电机、直流电机等各类电机的调试，以及基于 PROFINET 总线的运动控制。
+
+### 直线电机调试工具
+
+我用 Python 和 PowerShell 将现场调试经验整理成可复用的脚本和 AI 技能。点击下表中的项目名称即可查看使用说明和源码。
 
 | 驱动器系列 | 项目入口 | 技术栈 |
 | :--- | :--- | :--- |
