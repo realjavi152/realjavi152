@@ -1,4 +1,4 @@
-![Motion Control · 电机调试与 PROFINET 总线运动控制解决方案](https://raw.githubusercontent.com/realjavi152-jpg/realjavi152-jpg/main/motion.svg)
+![Motion Control · 电机调试与 PROFINET 总线运动控制解决方案](https://raw.githubusercontent.com/realjavi152/realjavi152/main/motion.svg)
 
 ## 电机调试与 PROFINET 总线运动控制解决方案
 
@@ -10,7 +10,7 @@
 
 | 驱动器系列 | 项目入口 | 技术栈 |
 | :--- | :--- | :--- |
-| 清能德创 **CDD5-PN** | [DriveMaster →](https://github.com/realjavi152-jpg/drivemaster-cdd5-linear-motor) | PowerShell · Windows UI Automation |
-| 高创 **CDHD / CDHD2S** | [ServoStudio 2 →](https://github.com/realjavi152-jpg/servostudio2-linear-motor) | Python · ASCII 串口 · BiSS-C |
+| 清能德创 **CDD5-PN** | [DriveMaster →](https://github.com/realjavi152/drivemaster-cdd5-linear-motor) | PowerShell · Windows UI Automation |
+| 高创 **CDHD / CDHD2S** | [ServoStudio 2 →](https://github.com/realjavi152/servostudio2-linear-motor) | Python · ASCII 串口 · BiSS-C |
 
 欢迎通过项目的 **Issues** 交流调试工具的使用经验。
